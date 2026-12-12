@@ -1,0 +1,4 @@
+name: dev-guailla-resistance-api
+values:
+  - key: url_api
+    value: ''
