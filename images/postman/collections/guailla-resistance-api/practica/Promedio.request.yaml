@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url_api}}/practica/promedio"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "numeros":[12,56,32,3,4]
+    }
+order: 7000

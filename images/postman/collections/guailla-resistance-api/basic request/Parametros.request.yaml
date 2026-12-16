@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url_api}}/usuario/12"
+method: GET
+order: 5000

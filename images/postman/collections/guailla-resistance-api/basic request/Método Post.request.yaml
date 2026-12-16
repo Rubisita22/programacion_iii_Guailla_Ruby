@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url_api}}/registro/alumnos"
+method: POST
+order: 1000

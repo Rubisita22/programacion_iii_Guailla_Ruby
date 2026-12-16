@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos/{{id_vehiculo}}"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "precio": 21000
+    }
+order: 15000

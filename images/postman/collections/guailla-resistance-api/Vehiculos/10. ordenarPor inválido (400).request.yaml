@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos?ordenarPor=color"
+method: GET
+queryParams:
+  ordenarPor: color
+order: 10000

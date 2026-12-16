@@ -1,0 +1,16 @@
+$kind: http-request
+name: Promedio Nota
+url: "{{url_api}}/practica/promedio-nota"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "nombre": "Luck",
+      "apellido": "Skywalker",
+      "edad": 30,
+      "nota1": 8,
+      "nota2": 9,
+      "nota3": 10
+    }
+order: 5791

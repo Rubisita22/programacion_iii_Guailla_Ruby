@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url_api}}/practica/saludo/Ruby"
+method: GET
+body:
+  type: json
+  content: ""
+order: 1000

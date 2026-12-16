@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url_api}}/practica/palindromo"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "texto": "Anita lava la tina"
+    }
+order: 5645

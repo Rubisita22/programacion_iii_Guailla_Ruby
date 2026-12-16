@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos"
+method: GET
+body:
+  type: json
+  content: ""
+order: 1000

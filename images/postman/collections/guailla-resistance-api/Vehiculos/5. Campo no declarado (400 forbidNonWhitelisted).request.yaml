@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "placa": "XYZ-7788",
+      "marca": "Ford",
+      "modelo": "Ranger",
+      "anio": 2021,
+      "color": "Blanco",
+      "precio": 29000,
+      "descuentoSecreto": 9999
+    }
+order: 5000

@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "placa": "IBA-4455",
+      "marca": "Mazda",
+      "modelo": "CX-5",
+      "anio": 2023,
+      "color": "Azul",
+      "precio": 32500.50
+    }
+order: 2000

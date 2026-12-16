@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "placa": "12-ABCD",
+      "marca": "Toyota",
+      "modelo": "Yaris",
+      "anio": 2021,
+      "color": "Negro",
+      "precio": 15000
+    }
+order: 4000

@@ -1,0 +1,4 @@
+name: guailla-blog-api-localhost
+values:
+  - key: baseUrl
+    value: ''

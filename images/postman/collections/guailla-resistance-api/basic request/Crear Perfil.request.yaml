@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{url_api}}/crear/perfil"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "mensaje":"Registro Incluido",
+        "nombre": "Samuel",
+        "apellido": "Jackson",
+        "edad": 50
+    }
+order: 2000

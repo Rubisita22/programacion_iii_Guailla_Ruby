@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url_api}}/practica/calculadora"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "numero1":35,
+        "numero2":2,
+        "operacion":"division"
+    }
+order: 6000

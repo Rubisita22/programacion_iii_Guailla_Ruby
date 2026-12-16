@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos/{{id_vehiculo}}"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "placa": "PBA-1234",
+      "marca": "Toyota",
+      "modelo": "Corolla Cross",
+      "anio": 2021,
+      "color": "Plata",
+      "precio": 21000,
+      "disponible": true
+    }
+order: 14000

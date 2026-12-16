@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos?anioMin=2019&anioMax=2023&disponible=true&ordenarPor=precio&orden=DESC"
+method: GET
+queryParams:
+  anioMin: "2019"
+  anioMax: "2023"
+  disponible: "true"
+  ordenarPor: precio
+  orden: DESC
+order: 8000

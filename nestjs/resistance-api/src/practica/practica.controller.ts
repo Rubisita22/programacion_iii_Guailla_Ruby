@@ -1,4 +1,4 @@
-import { Controller, Get, Param, Post, Query, Body } from '@nestjs/common';
+import { Controller, Get, Param, Post, Query, Body, HttpCode, ParseIntPipe } from '@nestjs/common';
 import { PracticaService } from './practica.service';
 
 @Controller('practica')
@@ -47,5 +47,44 @@ export class PracticaController {
     @Param('altura') altura: string,
   ): any {
     return this.practicaService.areaTriangulo(base, altura);
+  }
+
+  @Post('promedio-nota')
+  promedioEstudiante(
+    @Body()
+    estudiante: {nombre: string; apellido: string; edad: number;
+      nota1: number;
+      nota2: number;
+      nota3: number;
+    },
+  ): any {
+    return this.practicaService.promedioNota(estudiante);
+  }
+
+  @Post('promedio-nota-separado')
+  promedioNotaSeparado(@Body()estudiante: {nombre: string;apellido: string;
+  edad: number; nota1: number; nota2: number;nota3: number;},
+  ): any {
+    return this.practicaService.promedioNotaSeparado(estudiante);
+  }
+
+  // POST /practica/estadisticas  body: { "numeros": [4, 8, 15, 16, 23, 42] }
+  @Post('estadisticas')
+  @HttpCode(200)
+  estadisticas(@Body('numeros') numeros: number[]) {
+    return this.practicaService.estadisticas(numeros);
+  }
+
+  // GET /practica/fizzbuzz/20
+  @Get('fizzbuzz/:hasta')
+  fizzbuzz(@Param('hasta', ParseIntPipe) hasta: number) {
+    return this.practicaService.fizzBuzz(hasta);
+  }
+
+  // POST /practica/palindromo    body: { "texto": "Anita lava la tina" }
+  @Post('palindromo')
+  @HttpCode(200)
+  palindromo(@Body('texto') texto: string) {
+    return this.practicaService.esPalindromo(texto ?? '');
   }
 }

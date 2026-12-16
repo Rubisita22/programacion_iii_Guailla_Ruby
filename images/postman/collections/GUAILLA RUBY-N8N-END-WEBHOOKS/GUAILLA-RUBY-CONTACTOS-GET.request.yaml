@@ -1,4 +1,12 @@
 $kind: http-request
-url: ""
-method: GET
+url: https://n8n.francisco-higuera.site/webhook-test/guailla-ruby-contactos
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "nombre": "rubyguailla",
+        "email":"ruby.guailla@ute.edu.ec",
+        "telefono":"0968109954"
+    }
 order: 1000
