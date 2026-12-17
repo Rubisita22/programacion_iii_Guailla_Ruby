@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/users/{{id_usuario}}/desactivar"
+method: PATCH
+order: 11000

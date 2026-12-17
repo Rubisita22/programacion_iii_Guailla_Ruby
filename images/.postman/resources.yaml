@@ -7,6 +7,8 @@ workspace:
 cloudResources:
   collections:
     ../postman/collections/Vehiculos API: 7d232be9-338a-44df-897f-888511bb9ada
+    ../postman/collections/Categories API: 24cea289-cb9c-49cb-8eb1-fce44400865a
+    ../postman/collections/Posts API: 5d88ac26-9666-495f-8c4f-e34551cb234f
 
 # All resources in the `postman/` folder are automatically registered in Local View.
 # Point to additional files outside the `postman/` folder to register them individually. Example:

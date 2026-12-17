@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/categories/{{id_categoria}}"
+method: DELETE
+order: 9000

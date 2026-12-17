@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/users/{{id_usuario}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "email": "ana.nueva@correo.com"
+    }
+order: 9000

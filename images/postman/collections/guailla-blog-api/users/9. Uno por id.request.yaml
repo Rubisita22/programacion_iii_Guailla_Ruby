@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/users/{{id_usuario}}"
+method: GET
+order: 8611

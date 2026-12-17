@@ -2,3 +2,7 @@ name: guailla-blog-api-localhost
 values:
   - key: baseUrl
     value: ''
+  - key: id_categoria
+    value: 8a2b756f-c1aa-40c5-adf5-7d9c6ee4d3cb
+  - key: id_usuario
+    value: 1ea11923-76eb-4121-846b-728cf6063c81

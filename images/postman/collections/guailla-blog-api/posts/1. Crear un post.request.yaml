@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/posts"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Introducción a NestJS",
+      "content": "Contenido del artículo de prueba.",
+      "categoryId": "{{id_categoria}}",
+      "authorId": "{{id_usuario}}",
+      "published": true
+    }
+order: 1000
