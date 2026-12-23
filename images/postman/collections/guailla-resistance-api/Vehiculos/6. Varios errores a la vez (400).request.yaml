@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "placa": "nope",
+      "marca": "X",
+      "modelo": "",
+      "anio": 1800,
+      "color": "ab",
+      "precio": -5
+    }
+order: 6000

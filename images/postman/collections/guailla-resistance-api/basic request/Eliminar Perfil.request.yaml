@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url_api}}/borrar/perfil/50"
+method: DELETE
+body:
+  type: json
+  content: ""
+order: 4914

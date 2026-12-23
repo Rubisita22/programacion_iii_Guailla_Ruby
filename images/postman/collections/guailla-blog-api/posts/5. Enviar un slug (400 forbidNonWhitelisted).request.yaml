@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/posts"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Un titulo",
+      "content": "Contenido largo aqui",
+      "categoryId": "{{id_categoria}}",
+      "slug": "lo-pongo-yo"
+    }
+order: 5000

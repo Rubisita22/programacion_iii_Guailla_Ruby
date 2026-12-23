@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url_api}}/practica/fizzbuzz/20"
+method: GET
+body:
+  type: json
+  content: ""
+order: 5565

@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos/{{id_vehiculo}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "precio": 17900,
+      "disponible": false
+    }
+order: 13000

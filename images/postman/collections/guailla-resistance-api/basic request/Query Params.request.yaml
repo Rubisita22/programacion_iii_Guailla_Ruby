@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url_api}}/ordenes?estado=activo&pagado=si"
+method: GET
+queryParams:
+  estado: activo
+  pagado: si
+order: 6000

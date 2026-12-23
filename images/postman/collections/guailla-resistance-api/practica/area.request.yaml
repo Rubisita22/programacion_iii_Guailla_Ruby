@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url_api}}/practica/area-triangulo/10/5"
+method: GET
+order: 5000

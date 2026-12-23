@@ -1,0 +1,7 @@
+$kind: collection
+description: ""
+variables:
+  id_post: PEGA-AQUI-EL-ID
+  id_categoria: PEGA-AQUI-EL-ID-DE-CATEGORIA
+  id_categoria_otra: OTRO-ID-DE-CATEGORIA
+  id_usuario: PEGA-AQUI-EL-ID-DE-USUARIO

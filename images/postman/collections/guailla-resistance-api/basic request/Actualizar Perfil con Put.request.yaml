@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url_api}}/modificar/perfil/45"
+method: PUT
+body:
+  type: json
+  content: |-
+    {
+        "nombre": "Samuel Javier",
+        "apellido": "Jackson Gonzalez",
+        "edad": 60
+    }
+order: 4000

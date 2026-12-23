@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url_api}}/practica/suma?numero1=25&numero2=10"
+method: GET
+queryParams:
+  numero1: "25"
+  numero2: "10"
+order: 2000

@@ -1,1 +1,3 @@
 $kind: collection
+variables:
+  id_vehiculo: PEGA-AQUI-UN-ID

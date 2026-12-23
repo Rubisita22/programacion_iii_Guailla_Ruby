@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos/placa/pba1234"
+method: GET
+order: 12000

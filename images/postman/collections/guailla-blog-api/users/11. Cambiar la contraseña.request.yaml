@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/users/{{id_usuario}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "password": "otraclave123"
+    }
+order: 10000

@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/categories"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Otra",
+      "slug": "Con Mayúsculas Y Espacios"
+    }
+order: 4000

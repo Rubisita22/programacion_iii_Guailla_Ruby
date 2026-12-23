@@ -1,4 +1,6 @@
 $kind: http-request
-url: ""
-method: GET
+url: https://n8n.francisco-higuera.site/webhook/guailla-ruby-delete-contactos?id=6
+method: DELETE
+queryParams:
+  id: "6"
 order: 1745

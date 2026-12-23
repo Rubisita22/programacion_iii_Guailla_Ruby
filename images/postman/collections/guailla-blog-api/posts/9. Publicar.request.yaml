@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/posts/{{id_post}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "published": true
+    }
+order: 9000

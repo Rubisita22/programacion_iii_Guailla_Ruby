@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/categories/slug/programacion-web"
+method: GET
+order: 6000

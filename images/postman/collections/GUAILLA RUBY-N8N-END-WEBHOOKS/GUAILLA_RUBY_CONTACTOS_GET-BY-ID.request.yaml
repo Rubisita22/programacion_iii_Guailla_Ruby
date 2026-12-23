@@ -1,4 +1,6 @@
 $kind: http-request
-url: ""
+url: https://n8n.francisco-higuera.site/webhook-test/guailla-ruby-contactos-by-id?id=6
 method: GET
+queryParams:
+  id: "6"
 order: 1731

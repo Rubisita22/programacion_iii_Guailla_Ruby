@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/categories/{{id_categoria}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Desarrollo Web Moderno"
+    }
+order: 7000

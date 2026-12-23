@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url_api}}/vehiculos?marca=Toyota"
+method: GET
+queryParams:
+  marca: Toyota
+order: 7000

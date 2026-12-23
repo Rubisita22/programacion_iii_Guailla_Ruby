@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{url_api}}/modificar-edad/perfil/48"
+method: PATCH
+body:
+  type: json
+  content: |-
+    {
+        "mensaje":"Registro Incluido",
+        "id":"48",
+        "nombre": "Samuel Javier",
+        "apellido": "Jackson",
+        "edad": 65
+    }
+order: 4872

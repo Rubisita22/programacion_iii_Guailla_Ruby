@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/users"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "username": "admin",
+      "email": "admin@correo.com",
+      "password": "admin12345",
+      "role": "admin"
+    }
+order: 2000

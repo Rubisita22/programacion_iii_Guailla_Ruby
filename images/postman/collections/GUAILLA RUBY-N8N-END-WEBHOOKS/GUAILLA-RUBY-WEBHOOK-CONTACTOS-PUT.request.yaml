@@ -1,4 +1,14 @@
 $kind: http-request
-url: ""
-method: GET
+url: https://n8n.francisco-higuera.site/webhook/guailla-ruby-update-contactos?id=11
+method: PUT
+queryParams:
+  id: "11"
+body:
+  type: json
+  content: |-
+    {
+        "nombre": "ruby modificado",
+        "email":"ruby.guailla_modificado@ute.edu.ec",
+        "telefono":"0968109954"
+    }
 order: 3000
