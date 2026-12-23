@@ -33,7 +33,7 @@ export class PracticaService {
     }
     return {
       mensaje: 'Operacion Exitosa',
-      resultado: resultado ? resultado : 'Operacion Invalida',
+      resultado: resultado !== null ? resultado : 'Operacion Invalida',
     };
   }
 
